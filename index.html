@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claudia Ameyaadanquah - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Claudia</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Hi, I'm Claudia Ameyaadanquah
+                </h1>
+                <p class="hero-subtitle">Computer Science Student & Aspiring Developer</p>
+                <p class="hero-description">
+                    Focused third-year Computer Science student at KNUST, eager to learn and contribute 
+                    through internships and National Service opportunities.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="social-links">
+                    <a href="mailto:danquahclaudia97@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:0591654427" class="social-link">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/claudia-danquah" class="social-link" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-container">
+                    <img src="images/Claudy1.jpg" alt="Claudia Ameyaadanquah" class="profile-img">
+                    <div class="image-overlay">
+                        <button class="view-image-btn" onclick="openImageModal('images/Claudy1.jpg')">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I am a focused second-year Computer Science student at KNUST and I am really eager to find an 
+                        opportunity for an internship or National Service where I can learn and contribute. During my time in 
+                        Senior High School, I was chosen to be the Main Health Prefect, which shows I am responsible and care 
+                        about helping others.
+                    </p>
+                    <p>
+                        I am now looking forward to using these qualities and my enthusiasm to support a 
+                        team and acquire new skills in the field of technology and software development.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>2+</h3>
+                            <p>Years of Study</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5+</h3>
+                            <p>Technologies</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1</h3>
+                            <p>Leadership Role</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-images">
+                    <div class="image-grid">
+                        <div class="image-item" onclick="openImageModal('images/Claudy4.jpg')">
+                            <img src="images/Claudy4.jpg" alt="Claudia">
+                            <div class="image-overlay">
+                                <i class="fas fa-expand"></i>
+                            </div>
+                        </div>
+                        <div class="image-item" onclick="openImageModal('images/Claudy5.jpg')">
+                            <img src="images/Claudy5.jpg" alt="Claudia">
+                            <div class="image-overlay">
+                                <i class="fas fa-expand"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Abilities</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span>HTML</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Database</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span>MySQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop-code"></i> Computing Skills</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span>Web Development</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Problem Solving</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Data Structures & Algorithms</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-paint-brush"></i> Design Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span>Figma</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/Claudy2.jpg" alt="Crypto App Project" onclick="openImageModal('images/Claudy2.jpg')">
+                        <div class="project-overlay">
+                            <button class="view-btn" onclick="openImageModal('images/Claudy2.jpg')">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Cloning a Crypto App (OKX)</h3>
+                        <p>Group project involving adding new logo, name, features, finding problems and solving them to make the app unique.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Mobile Development</span>
+                            <span class="tech-tag">UI/UX Design</span>
+                            <span class="tech-tag">Problem Solving</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/Claudy3.jpg" alt="Portfolio Project" onclick="openImageModal('images/Claudy3.jpg')">
+                        <div class="project-overlay">
+                            <button class="view-btn" onclick="openImageModal('images/Claudy3.jpg')">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>Modern, responsive portfolio website showcasing skills, projects, and professional experience.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education & Leadership</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>BSc. Computer Science</h3>
+                        <h4>Kwame Nkrumah University of Science and Technology (KNUST)</h4>
+                        <p class="timeline-date">Expected 2027</p>
+                        <p>Kumasi, Ashanti Region</p>
+                        <a href="https://www.knust.edu.gh" class="school-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Visit School Website
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Senior High School</h3>
+                        <h4>Serwaa Nyarko Girls Senior High School</h4>
+                        <p class="timeline-date">2020-2023</p>
+                        <p>Dichemso-Kumasi, Ashanti Region</p>
+                        <p><strong>Leadership Role:</strong> Main Health Prefect (2023)</p>
+                        <ul>
+                            <li>Responsible for the health and well-being of all students</li>
+                            <li>Collaborated with teachers to promote a healthy school environment</li>
+                        </ul>
+                        <a href="#" class="school-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Visit School Website
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Junior High School</h3>
+                        <h4>Calvary Temple A/G School</h4>
+                        <p class="timeline-date">2017-2020</p>
+                        <p>Atafoa-Kumasi, Ashanti Region</p>
+                        <a href="#" class="school-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Visit School Website
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect!</h3>
+                    <p>I'm always interested in new opportunities and collaborations. Feel free to reach out!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:danquahclaudia97@gmail.com">danquahclaudia97@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:0591654427">0591654427</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <a href="https://linkedin.com/in/claudia-danquah" target="_blank">Claudia Danquah</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="referees">
+                        <h4>Referees</h4>
+                        <div class="referee">
+                            <h5>Sylvia Esi Assuon</h5>
+                            <p>Assistant Headmistress, Serwaa Nyarko Girls' Senior High School</p>
+                            <p>Email: <a href="mailto:sylviamanu@gmail.com">sylviamanu@gmail.com</a></p>
+                            <p>Contact: <a href="tel:0249279553">0249279553</a></p>
+                        </div>
+                        <div class="referee">
+                            <h5>Farila Alhassan</h5>
+                            <p>Form Mistress, Serwaa Nyarko Girls' Senior High School</p>
+                            <p>Email: <a href="mailto:Farilaalhassan94@gmail.com">Farilaalhassan94@gmail.com</a></p>
+                            <p>Contact: <a href="tel:0549529153">0549529153</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Claudia Ameyaadanquah. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="mailto:danquahclaudia97@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:0591654427" class="social-link">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/claudia-danquah" class="social-link" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeImageModal()">&times;</span>
+            <img id="modalImage" src="" alt="">
+            <div class="modal-nav">
+                <button class="modal-btn" onclick="previousImage()">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="modal-btn" onclick="nextImage()">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
